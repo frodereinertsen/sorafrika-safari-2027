@@ -1,0 +1,27 @@
+# Bildekreditering (Wikimedia Commons)
+Frie bilder (CC / public domain). Attribusjon under. Bytt gjerne enkeltbilder.
+- **00-hero-blyde-canyon.jpg** — File:Blyde River Canyon, Mpumalanga, South Africa (20489403876).jpg · CC BY 2.0 · South African Tourism from South Africa · https://commons.wikimedia.org/wiki/File:Blyde_River_Canyon,_Mpumalanga,_South_Africa_(20489403876).jpg
+- **00-selfdrive-road.jpg** — File:A Kruger landscape.jpg · CC BY 2.0 · Robert Cutts · https://commons.wikimedia.org/wiki/File:A_Kruger_landscape.jpg
+- **01-blyde-rondavels.jpg** — File:The Three Rondavels, Blyde River Canyon.jpg · CC BY-SA 4.0 · Claidheamhmor · https://commons.wikimedia.org/wiki/File:The_Three_Rondavels,_Blyde_River_Canyon.jpg
+- **01-graskop-gorge.jpg** — File:Graskop Gorge (33535238788).jpg · CC BY-SA 2.0 · Bernard DUPONT from FRANCE · https://commons.wikimedia.org/wiki/File:Graskop_Gorge_(33535238788).jpg
+- **01-gods-window.jpg** — File:God's Window, Blyde River Canyon, Mpumalanga, South Africa (20489780666).jpg · CC BY 2.0 · South African Tourism from South Africa · https://commons.wikimedia.org/wiki/File:God%27s_Window,_Blyde_River_Canyon,_Mpumalanga,_South_Africa_(20489780666).jpg
+- **01-bourkes-potholes.jpg** — File:Blyde River Canyon Nature Reserve (ZA), Blyde River, Bourke's Luck Potholes -- 2024 -- 9997.jpg · CC BY-SA 4.0 · Dietmar Rabich · https://commons.wikimedia.org/wiki/File:Blyde_River_Canyon_Nature_Reserve_(ZA),_Blyde_River,_Bourke%27s_Luck_Potholes_--_2024_--_9997.jpg
+- **01-sudwala-caves.jpg** — File:Entrance to the Sudwala Caves.jpg · CC BY-SA 3.0 · Guyermer · https://commons.wikimedia.org/wiki/File:Entrance_to_the_Sudwala_Caves.jpg
+- **01-lisbon-falls.jpg** — File:Lisbon Falls - Tvl.jpg · CC BY-SA 3.0 · The original uploader was Georgio at French Wikipedia. · https://commons.wikimedia.org/wiki/File:Lisbon_Falls_-_Tvl.jpg
+- **01-pilgrims-rest.jpg** — File:Old Town Pelgrims Rest.jpg · CC BY-SA 4.0 · Edward Middleton · https://commons.wikimedia.org/wiki/File:Old_Town_Pelgrims_Rest.jpg
+- **02-kruger-elephant.jpg** — File:Kruger National Park (ZA), Elefant -- 2024 -- 0106.jpg · CC BY-SA 4.0 · Dietmar Rabich · https://commons.wikimedia.org/wiki/File:Kruger_National_Park_(ZA),_Elefant_--_2024_--_0106.jpg
+- **02-kruger-lion.jpg** — File:Kruger National Park (ZA), Löwe -- 2024 -- 0845.jpg · CC BY-SA 4.0 · Dietmar Rabich · https://commons.wikimedia.org/wiki/File:Kruger_National_Park_(ZA),_L%C3%B6we_--_2024_--_0845.jpg
+- **02-kruger-selfdrive.jpg** — File:Kruger National Park (ZA), Giraffe -- 2024 -- 0431.jpg · CC BY-SA 4.0 · Dietmar Rabich · https://commons.wikimedia.org/wiki/File:Kruger_National_Park_(ZA),_Giraffe_--_2024_--_0431.jpg
+- **02-kruger-leopard.jpg** — File:Leopard (Panthera pardus pardus) young female Kruger 2.jpg · CC BY-SA 4.0 · Charles J. Sharp · https://commons.wikimedia.org/wiki/File:Leopard_(Panthera_pardus_pardus)_young_female_Kruger_2.jpg
+- **03-mlilwane-zebra.jpg** — File:Plains zebra in Mlilwane Wildlife Sanctuary 02.jpg · CC BY-SA 4.0 · Bernard Gagnon · https://commons.wikimedia.org/wiki/File:Plains_zebra_in_Mlilwane_Wildlife_Sanctuary_02.jpg
+- **03-eswatini-culture.jpg** — File:Mantenga danseurs du Swazi Cultural Village.jpg · CC BY-SA 4.0 · Pierre André Leclercq · https://commons.wikimedia.org/wiki/File:Mantenga_danseurs_du_Swazi_Cultural_Village.jpg
+- **04-stlucia-hippo.jpg** — File:Hippopotamus at St.Lucia.jpg · CC BY-SA 3.0 · Petter Lindgren · https://commons.wikimedia.org/wiki/File:Hippopotamus_at_St.Lucia.jpg
+- **04-cape-vidal.jpg** — File:Cape Vidal Beach ... (33450205598).jpg · CC BY-SA 2.0 · Bernard DUPONT from FRANCE · https://commons.wikimedia.org/wiki/File:Cape_Vidal_Beach_..._(33450205598).jpg
+- **04-sodwana-snorkel.jpg** — File:SODWANA BAY Beach (Humpback whale in foreground) - panoramio.jpg · CC BY-SA 3.0 · FinlayCox143 · https://commons.wikimedia.org/wiki/File:SODWANA_BAY_Beach_(Humpback_whale_in_foreground)_-_panoramio.jpg
+- **04-dolphins.jpg** — File:Eilat Dolphin Reef (3).jpg · CC BY-SA 4.0 · טל שמע · https://commons.wikimedia.org/wiki/File:Eilat_Dolphin_Reef_(3).jpg
+- **04-whale.jpg** — File:Hawaiian Islands Humpback Whale National Marine Sanctuary submerged humpback whales.png · Public domain · Ed Lyman/National Oceanic and Atmospheric Administration · https://commons.wikimedia.org/wiki/File:Hawaiian_Islands_Humpback_Whale_National_Marine_Sanctuary_submerged_humpback_whales.png
+- **05-drakensberg.jpg** — File:Amphitheatre Drakensberg View.jpg · CC BY-SA 3.0 · PhilippN · https://commons.wikimedia.org/wiki/File:Amphitheatre_Drakensberg_View.jpg
+- **05-san-rock-art.jpg** — File:ELANDS - San rock-art panel at Eland Cave, Cathedral Peak, South Africa, 2017.jpg · CC BY-SA 4.0 · Josep M. Gracia · https://commons.wikimedia.org/wiki/File:ELANDS_-_San_rock-art_panel_at_Eland_Cave,_Cathedral_Peak,_South_Africa,_2017.jpg
+- **05-tugela-falls.jpg** — File:Tugela falls.jpg · CC BY-SA 4.0 · Juniper339 · https://commons.wikimedia.org/wiki/File:Tugela_falls.jpg
+- **06-braai.jpg** — File:A Real Braai, South Africa-3619.jpg · CC BY-SA 3.0 · Victorgrigas · https://commons.wikimedia.org/wiki/File:A_Real_Braai,_South_Africa-3619.jpg
+- **06-zebra.jpg** — File:Makalali Game Reserve (ZA), Zebra -- 2024 -- 1452.jpg · CC BY-SA 4.0 · Dietmar Rabich · https://commons.wikimedia.org/wiki/File:Makalali_Game_Reserve_(ZA),_Zebra_--_2024_--_1452.jpg
